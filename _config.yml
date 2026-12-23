@@ -7,7 +7,7 @@ title: 賾月境界奇譚
 subtitle: 'Esoteric Chronicles of the Lunar Frontier'
 description: '此間一切非真有之物～'
 keywords: blog yukikusa tarikko tarikkochan tarikko-chan scetayh scetaychan scetayh-chan
-author: 幸草_Tarikko-ScetayhChan
+author: 幸草_Tarikko-Scetayhchan
 language: zh-CN
 timezone: 'Asia/Shanghai'
 
@@ -212,7 +212,7 @@ OhMyLive2d:
            {
              id: 'github',
              icon: 'github-fill',
-             title: '幸草_Tarikko-ScetayhChanのGitHub',
+             title: '幸草_Tarikko-ScetayhchanのGitHub',
              onClick: ()=>window.open('https://github.com/scetayh')
            }
          ]
@@ -251,5 +251,5 @@ OhMyLive2d:
         message:
           - 我好想见你，我一直没能发现这份自己无从感觉到的想要见你的想法。
           - 只要有那份回忆在，我就什么都做得到。
-          - 我啊，想要知道宇宙的一切哦。从构成开始，到底是由什么构成的呢，全部！总有一天会明白的吧？	
+          - 我啊，想要知道宇宙的一切哦。从构成开始，到底是由什么构成的呢，全部！总有一天会明白的吧？
           - 了解宇宙，就是在让人类进化哦。从某种意义上来说，这大概和破解传统唱片很像吧。
